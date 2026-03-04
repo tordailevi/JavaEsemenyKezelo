@@ -2,6 +2,8 @@ package model;
 
 import java.time.LocalDateTime;
 
+//KÉSZ
+
 public class SportEsemeny extends Esemeny {
 
     private String csapat1;

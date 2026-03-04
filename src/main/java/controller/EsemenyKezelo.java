@@ -8,6 +8,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
+//KÉSZ
+
 public class EsemenyKezelo {
 
     private List<Esemeny> esemenyek = new ArrayList<>();

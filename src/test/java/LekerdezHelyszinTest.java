@@ -12,6 +12,8 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+//KÉSZ
+
 class LekerdezHelyszinTest {
 
     private EsemenyKezelo kezelo;

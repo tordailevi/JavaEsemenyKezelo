@@ -2,6 +2,8 @@ package model;
 
 import java.time.LocalDateTime;
 
+//KÉSZ
+
 public class KoncertEsemeny extends Esemeny {
 
     private String eloado;

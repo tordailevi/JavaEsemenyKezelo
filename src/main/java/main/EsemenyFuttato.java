@@ -9,6 +9,8 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+//KÉSZ
+
 public class EsemenyFuttato {
 
     public static void main(String[] args) {

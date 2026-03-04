@@ -10,6 +10,8 @@ import java.time.LocalDateTime;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+//KÉSZ
+
 class OsszesEsemenyTest {
 
     private EsemenyKezelo kezelo;
